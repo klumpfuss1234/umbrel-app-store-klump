@@ -1,0 +1,24 @@
+manifestVersion: 1
+id: klump-aistor
+name: MinIO AIStor
+tagline: S3 object storage (AIStor Free, single node)
+icon: https://getumbrel.github.io/umbrel-apps-gallery/minio/icon.svg
+category: developer
+version: "RELEASE.2026-09-19T17-05-25Z"
+port: 9021
+description: >-
+  MinIO AIStor with a Free license, single node. S3 API on port 9020,
+  web console on 9021. Needs the license file in
+  app-data/klump-aistor/data/license/minio.license (not shipped here).
+developer: MinIO, Inc.
+website: https://min.io
+submitter: Klump
+submission: https://github.com/klumpfuss1234/umbrel-app-store-klump
+repo: https://github.com/klumpfuss1234/umbrel-app-store-klump
+support: https://docs.min.io/aistor/
+gallery: []
+releaseNotes: ""
+dependencies: []
+path: ""
+deterministicPassword: true
+defaultUsername: umbrel
