@@ -4,7 +4,7 @@ name: MinIO AIStor
 tagline: S3 object storage (AIStor Free, single node)
 icon: https://getumbrel.github.io/umbrel-apps-gallery/minio/icon.svg
 category: developer
-version: "RELEASE.2026-09-19T17-05-25Z"
+version: "RELEASE.2026-09-19T17-05-25Z-1"
 port: 9021
 description: >-
   MinIO AIStor with a Free license, single node. S3 API on port 9020,
@@ -17,7 +17,7 @@ submission: https://github.com/klumpfuss1234/umbrel-app-store-klump
 repo: https://github.com/klumpfuss1234/umbrel-app-store-klump
 support: https://docs.min.io/aistor/
 gallery: []
-releaseNotes: ""
+releaseNotes: "Ship data folders so they are owned by the umbrel user."
 dependencies: []
 path: ""
 deterministicPassword: true
